@@ -1,11 +1,11 @@
 #include <vector>
 
 template <typename Node>
-struct Segtree {
+struct SegmentTree {
     int n;
     std::vector<Node> tree;
 
-    Segtree(int n_) : n(n_) {
+    SegmentTree(int n_) : n(n_) {
         tree.assign(4 * n, Node());
         if (n > 0) {
             build(0, 0, n);
@@ -13,7 +13,7 @@ struct Segtree {
     }
 
     template <typename T>
-    Segtree(const std::vector<T>& arr) : n((int)arr.size()) {
+    SegmentTree(const std::vector<T>& arr) : n((int)arr.size()) {
         tree.assign(4 * n, Node());
         if (n > 0) {
             build(0, 0, n, arr);

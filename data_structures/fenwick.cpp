@@ -1,11 +1,11 @@
 #include <vector>
 
 template <typename T>
-struct Fenwik {
+struct Fenwick {
     int n;
     std::vector<T> tree;
 
-    Fenwik(int n_) : n(n_) {
+    Fenwick(int n_) : n(n_) {
         tree.assign(n + 1, T());
     }
 

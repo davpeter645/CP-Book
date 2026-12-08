@@ -3,7 +3,7 @@
 #include <random>
 
 template <typename T>
-struct Imptreap {
+struct ImplicitTreap {
     struct Node {
         T x;
         uint64_t y;
